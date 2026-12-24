@@ -1,3 +1,5 @@
+![](https://komarev.com/ghpvc/?username=debthverified&label=PAWNS&color=yellow)
+
 [most jolliest pony ever](https://github.com/PT-OF-CHRISTMAS)
 <br> I <3 Christmas
 
