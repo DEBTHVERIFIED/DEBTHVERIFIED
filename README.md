@@ -5,5 +5,6 @@
 
 I don't update this. I do check it a lot of times lol
 
-hi devoted duo, hopeless duo, crowcherub duo n 67 duo + sunset trio, coolio trio, pee trio n bubble guppy trio :-) my chungies
+hi devoted duo, crowcherub duo n 67 duo + sunset trio, coolio trio, pee trio n bubble guppy trio :-) my chungies
 <br> kill vendetta I hate that maricon
+<br> hopeless duo aka in need of an e8 duo is goated were the goats
